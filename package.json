@@ -1,0 +1,22 @@
+{
+  "name": "copy-bot",
+  "version": "1.0.0",
+  "description": "Polymarket copy trading bot — finds profitable traders and copies their bets",
+  "type": "module",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "bun build src/main.ts --outdir dist --target bun",
+    "start": "bun dist/main.js",
+    "dev": "bun run src/main.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@polymarket/clob-client": "^5.2.0",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.16.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.3.0"
+  }
+}
